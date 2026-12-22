@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spark Spot | Official Website — Spark Spot Studio</title>
+  <meta name="description" content="Spark Spot by Spark Spot Studio: 6-in-1 3D brain-training game featuring Spark Match, Spark Focus, Spark Finder, Spark Jump, Spark Pattern, and Spark Reflex." />
+  <meta name="theme-color" content="#FAF6F0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Outfit', sans-serif; }
+    .card-3d {
+      border: 2px solid #E5DCCD;
+      border-bottom-width: 6px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card-3d:hover { transform: translateY(-4px); }
+    .btn-3d {
+      border-bottom: 5px solid #9A1B10;
+      transition: transform 0.15s ease;
+    }
+    .btn-3d:active { transform: translateY(2px); }
+  </style>
+</head>
+<body class="bg-[#FAF6F0] text-[#2C241E] min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-[#FAF6F0]/90 backdrop-blur border-b border-[#E5DCCD]">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#F97316] to-[#D93829] border-b-4 border-[#9A1B10] flex items-center justify-center shadow-md">
+          <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C14.8 5.6 18 8.3 17 13.2C16.3 16.5 14.3 18.5 12 18.5C9.7 18.5 7.7 16.5 7 13.2C6 8.3 9.2 5.6 12 2Z"/>
+          </svg>
+        </div>
+        <div>
+          <div class="text-[11px] font-extrabold tracking-[0.2em] text-[#7A6F66] uppercase">Spark Spot Studio</div>
+          <div class="text-2xl font-black tracking-tight text-[#D93829] leading-none">SPARK SPOT</div>
+        </div>
+      </a>
+      <nav class="flex flex-wrap items-center justify-center gap-5 text-sm font-bold text-[#7A6F66]">
+        <a href="index.html" class="text-[#D93829]">Home</a>
+        <a href="about.html" class="hover:text-[#D93829] transition">About Us</a>
+        <a href="contact.html" class="hover:text-[#D93829] transition">Contact Support</a>
+        <a href="privacy-policy.html" class="hover:text-[#D93829] transition">Privacy Policy</a>
+        <a href="terms-and-conditions.html" class="hover:text-[#D93829] transition">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden py-16 md:py-24 px-5 bg-gradient-to-b from-[#FFF3E0] via-[#FAF6F0] to-[#FAF6F0]">
+    <div class="max-w-5xl mx-auto text-center">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FDECEB] border border-[#F5C2BE] text-[#D93829] text-xs font-extrabold tracking-widest uppercase mb-6">
+        6-IN-1 3D BRAIN &amp; REFLEX GAME
+      </span>
+
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight text-[#2C241E] leading-[1.1] mb-6">
+        Ignite Your Mind.<br />
+        <span class="text-[#D93829]">Master All 6 Spark Worlds.</span>
+      </h1>
+
+      <p class="max-w-2xl mx-auto text-base sm:text-lg text-[#7A6F66] font-medium mb-9">
+        Welcome to <strong class="text-[#2C241E]">Spark Spot</strong> by <strong class="text-[#2C241E]">Spark Spot Studio</strong> — a vibrant 3D mobile puzzle and reflex collection featuring 100 levels, 50 stages per level, global leaderboards, and Light &amp; Dark modes.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="about.html" class="btn-3d inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-[#D93829] text-white font-extrabold text-base shadow-lg hover:bg-[#C03022]">
+          Explore the 6 Modes
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-white border-2 border-[#E5DCCD] border-b-[5px] text-[#2C241E] font-extrabold text-base hover:bg-[#FFFDF9]">
+          Contact Support
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 Game Modes Grid -->
+  <main class="max-w-6xl mx-auto px-5 pb-20 flex-1 w-full">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl sm:text-4xl font-black text-[#2C241E]">6 Spark Modes in 1 App</h2>
+      <p class="text-[#7A6F66] font-medium mt-2">Every mode features 100 progressive levels, 3D visuals, and 3-round stages.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="card-3d bg-white rounded-3xl p-6 shadow-sm">
+        <div class="w-12 h-12 rounded-2xl bg-[#FFEBEE] text-[#E53935] flex items-center justify-center text-2xl font-black mb-4">🔥</div>
+        <div class="text-xs font-extrabold tracking-widest text-[#E53935] uppercase mb-1">Classic Logic</div>
+        <h3 class="text-xl font-black mb-2">Spark Match</h3>
+        <p class="text-sm text-[#7A6F66] leading-relaxed">Rotate matchsticks seamlessly on the board to ignite a fire chain from the Starter Flame to every Target Lantern while avoiding Water.</p>
+      </div>
+
+      <div class="card-3d bg-white rounded-3xl p-6 shadow-sm">
+        <div class="w-12 h-12 rounded-2xl bg-[#F3E8FF] text-[#7C3AED] flex items-center justify-center text-2xl font-black mb-4">🎯</div>
+        <div class="text-xs font-extrabold tracking-widest text-[#7C3AED] uppercase mb-1">Attention IQ</div>
+        <h3 class="text-xl font-black mb-2">Spark Focus</h3>
+        <p class="text-sm text-[#7A6F66] leading-relaxed">Track the target 3D Spark Person as multiple Spark Persons shuffle, swap, and shift colors across increasingly challenging rounds.</p>
+      </div>
+
+      <div class="card-3d bg-white rounded-3xl p-6 shadow-sm">
+        <div class="w-12 h-12 rounded-2xl bg-[#FEF3C7] text-[#D97706] flex items-center justify-center text-2xl font-black mb-4">📦</div>
+        <div class="text-xs font-extrabold tracking-widest text-[#D97706] uppercase mb-1">Observation IQ</div>
+        <h3 class="text-xl font-black mb-2">Spark Finder</h3>
+        <p class="text-sm text-[#7A6F66] leading-relaxed">Watch Spark Person hop inside a 3D matchstick box, follow the rapid shuffle, and spot the exact box when the dust settles.</p>
+      </div>
+
+      <div class="card-3d bg-white rounded-3xl p-6 shadow-sm">
+        <div class="w-12 h-12 rounded-2xl bg-[#D1FAE5] text-[#10B981] flex items-center justify-center text-2xl font-black mb-4">🚀</div>
+        <div class="text-xs font-extrabold tracking-widest text-[#10B981] uppercase mb-1">Arcade Timing</div>
+        <h3 class="text-xl font-black mb-2">Spark Jump</h3>
+        <p class="text-sm text-[#7A6F66] leading-relaxed">Hop 3D Spark Person across shifting wooden matchbox rafts over water lanes to reach the Golden Trophy at the top.</p>
+      </div>
+
+      <div class="card-3d bg-white rounded-3xl p-6 shadow-sm">
+        <div class="w-12 h-12 rounded-2xl bg-[#FCE7F3] text-[#EC4899] flex items-center justify-center text-2xl font-black mb-4">🧠</div>
+        <div class="text-xs font-extrabold tracking-widest text-[#EC4899] uppercase mb-1">Memory Sequence</div>
+        <h3 class="text-xl font-black mb-2">Spark Pattern</h3>
+        <p class="text-sm text-[#7A6F66] leading-relaxed">Memorize the exact 3D pad order as Spark Person pops up across 3×3 to 5×5 grids and repeat the sequence accurately.</p>
+      </div>
+
+      <div class="card-3d bg-white rounded-3xl p-6 shadow-sm">
+        <div class="w-12 h-12 rounded-2xl bg-[#E0F2FE] text-[#0EA5E9] flex items-center justify-center text-2xl font-black mb-4">⚡</div>
+        <div class="text-xs font-extrabold tracking-widest text-[#0EA5E9] uppercase mb-1">Speed &amp; Reflex</div>
+        <h3 class="text-xl font-black mb-2">Spark Reflex</h3>
+        <p class="text-sm text-[#7A6F66] leading-relaxed">Catch 3D Spark Persons popping out of matchbox pads before the countdown ends while dodging Water splash decoys.</p>
+      </div>
+    </div>
+
+    <!-- Trust & Compliance Strip -->
+    <section class="mt-14 card-3d bg-white rounded-3xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h3 class="text-2xl font-black text-[#2C241E]">Built for Safe, Fair Play on Google Play</h3>
+        <p class="text-[#7A6F66] text-sm mt-1">Transparent privacy practices, optional rewarded ads, Google Play Billing for upgrades, and responsive email support.</p>
+      </div>
+      <div class="flex flex-wrap gap-3 shrink-0">
+        <a href="privacy-policy.html" class="px-5 py-3 rounded-xl bg-[#FAF6F0] border border-[#E5DCCD] text-sm font-bold text-[#2C241E] hover:border-[#D93829]">Privacy Policy</a>
+        <a href="terms-and-conditions.html" class="px-5 py-3 rounded-xl bg-[#FAF6F0] border border-[#E5DCCD] text-sm font-bold text-[#2C241E] hover:border-[#D93829]">Terms &amp; Conditions</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-[#E5DCCD] py-10 px-5 text-center">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-xl font-black text-[#D93829]">SPARK SPOT</div>
+      <p class="text-sm text-[#7A6F66] mt-1">Crafted by Spark Spot Studio • <a href="mailto:sparkspotstudios@gmail.com" class="text-[#D93829] font-bold hover:underline">sparkspotstudios@gmail.com</a></p>
+      <div class="flex flex-wrap justify-center gap-6 mt-5 text-sm font-semibold text-[#7A6F66]">
+        <a href="index.html" class="hover:text-[#D93829]">Home</a>
+        <a href="about.html" class="hover:text-[#D93829]">About Us</a>
+        <a href="contact.html" class="hover:text-[#D93829]">Contact Support</a>
+        <a href="privacy-policy.html" class="hover:text-[#D93829]">Privacy Policy</a>
+        <a href="terms-and-conditions.html" class="hover:text-[#D93829]">Terms &amp; Conditions</a>
+      </div>
+      <p class="text-xs text-[#9C9086] mt-6">&copy; 2026 Spark Spot Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
